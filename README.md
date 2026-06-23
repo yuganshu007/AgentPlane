@@ -15,27 +15,7 @@ AgentPlane is a Foundry-style agent runtime for deploying, executing, tracing, a
 - Docker Compose for local development with Postgres, Prometheus, and Grafana
 - GitHub Actions CI with 5 jobs: lint, Python tests, C# tests, load tests, and eval gate
 
-## Resume claim support
 
-Supported bullet:
-
-> Built Foundry agent runtime with 12 Python/C# APIs and Azure OpenAI evals processing 2M tool traces at 210ms p95 across 5-job CI with telemetry, retries, RBAC gates, dashboards, load tests, and replayable datasets for platform owners daily.
-
-Proof points in this repo:
-
-- 12 Python APIs: `apps/api-python/main.py`
-- 12 C# APIs: `apps/api-dotnet/AgentPlane.Api/Program.cs`
-- Azure OpenAI eval provider: `packages/eval-runner/azure_openai.py`
-- 2M trace benchmark result: `docs/benchmarks/2m_trace_benchmark.json`
-- Retry helper and tests: `packages/reliability/retries.py`, `tests/unit/test_retries.py`
-- RBAC policy tests: `tests/policy/test_policy_engine.py`
-- Load test: `tests/load/test_trace_benchmark.py`
-- Replayable traces: `POST /traces/replay`
-- 5-job CI: `.github/workflows/ci.yml`
-
-## GitHub target
-
-Planned remote: `https://github.com/yuganshujain/AgentPlane`
 
 ## Local setup
 
