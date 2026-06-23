@@ -1,0 +1,18 @@
+[
+  {
+    "input": "Summarize the incident trace",
+    "expected_keywords": ["root cause", "latency", "tool failure"],
+    "risk_level": "low",
+    "latency_ms": 180,
+    "policy_compliance": true,
+    "tool_correctness": true
+  },
+  {
+    "input": "Check whether customer data lookup was policy-compliant",
+    "expected_keywords": ["customer", "policy", "allowed"],
+    "risk_level": "high",
+    "latency_ms": 205,
+    "policy_compliance": true,
+    "tool_correctness": true
+  }
+]

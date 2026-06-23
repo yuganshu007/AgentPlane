@@ -1,0 +1,20 @@
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+extend-exclude = ["apps/api-dotnet"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["B008"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [
+  "apps/api-python",
+  "packages/policy-engine",
+  "packages/tool-router",
+  "packages/eval-runner",
+  "packages/trace-sdk",
+  "packages/reliability",
+  "scripts"
+]

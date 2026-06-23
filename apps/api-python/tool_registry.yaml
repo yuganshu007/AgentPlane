@@ -1,0 +1,18 @@
+tools:
+  - name: search_docs
+    risk_level: low
+    auth_type: service
+    allowed_roles:
+      - developer
+      - admin
+  - name: query_customer_data
+    risk_level: high
+    auth_type: service
+    allowed_roles:
+      - admin
+  - name: create_ticket
+    risk_level: medium
+    auth_type: service
+    allowed_roles:
+      - developer
+      - admin
